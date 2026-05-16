@@ -1,0 +1,18 @@
+# ── Audio processing ──────────────────────────────────────────────────────────
+demucs>=4.0.0            # stem separation (htdemucs model)
+basic-pitch>=0.3.0       # MIDI note detection (Spotify)
+librosa>=0.10.0          # BPM + beat detection
+soundfile>=0.12.0        # audio I/O backend used by librosa and basic-pitch
+numpy>=2.2.2
+torchaudio==2.1.0
+
+# ── Metadata & identification ─────────────────────────────────────────────────
+shazamio                 # Shazam song identification (async)
+musicbrainzngs>=0.7.0    # MusicBrainz API client
+requests>=2.31.0         # HTTP requests (Cover Art Archive)
+
+# ── Image ─────────────────────────────────────────────────────────────────────
+Pillow>=10.0.0           # cover art download + placeholder generation
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0     # load .env file for ACOUSTID_API_KEY
